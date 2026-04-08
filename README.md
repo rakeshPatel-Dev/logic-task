@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# User & Posts Dashboard - Vrit Technology Trainee Task
 
-## Getting Started
+A high-performance, premium-designed dashboard built with **Next.js 15 (App Router)** and **TypeScript**. This project implements "Task 2 (Logical)" of the Vrit Technology Frontend Trainee assignment, featuring a minimalist B&W SaaS aesthetic.
 
-First, run the development server:
+## 🚀 Live Demo
+*(Insert your live URL here after deployment, e.g., on Vercel)*
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## ✨ Key Features
+
+- **User Directory**: Centralized management of users with real-time, client-side filtering.
+- **Instant Search**: Optimized search logic to filter users by Name and Email simultaneously.
+- **Dynamic Post Management**: View all posts for a specific user via dynamic routing.
+- **Add New Post**: Functional form with **Zod validation** for title and body.
+- **Persistence**: Newly created posts are stored in `localStorage` and persist across browser sessions.
+- **B&W SaaS Aesthetic**: A neutral, monochromatic, and professional design system powered by **Tailwind CSS**.
+- **Responsive Layout**: Designed for seamless use across mobile, tablet, and desktop devices.
+- **State Management**: Centralized store using **Zustand** for predictable data flow and local storage sync.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **State Management**: [Zustand](https://zustand-demo.pmnd.rs/)
+- **Form Validation**: [Zod](https://zod.dev/) & [React Hook Form](https://react-hook-form.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+## 📦 Getting Started
+
+### Prerequisites
+
+- Node.js (Latest LTS version recommended)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd user-dashboard
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## 📁 Folder Structure
+
+```text
+src/
+├── app/            # Next.js App Router (Pages & Layouts)
+├── components/     # Reusable UI components (Cards, Forms, Lists)
+├── store/          # Zustand state management stores
+├── lib/            # Utility functions and validation schemas
+├── types/          # TypeScript interfaces and types
+└── app/globals.css # Global styles and theme tokens
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📝 Assignment Requirements (Task 2)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- [x] Fetch users and posts from JSONPlaceholder API.
+- [x] Implement "View Posts" navigation to `/users/[id]`.
+- [x] Instant client-side search filtering.
+- [x] Integrated Loading/Error states.
+- [x] Local storage persistence for new posts.
+- [x] **Bonus**: Zustand state management.
+- [x] **Bonus**: Zod form validation.
+- [x] **Bonus**: Next.js App Router features.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Developed as part of the **Vrit Technology** Recruitment Process.
